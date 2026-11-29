@@ -1,0 +1,51 @@
+{
+  "packageName": "Gerçek Takımlar 2026",
+  "leagues": [
+    {
+      "leagueName": "Süper Lig",
+      "countryName": "Türkiye",
+      "teams": [
+        {
+          "teamName": "Fenerbahçe",
+          "logoUrl": "",
+          "budget": 45000000,
+          "reputation": 88,
+          "starRating": 4,
+          "teamColor": "#F7D117",
+          "formation": "4-3-3",
+          "players": []
+        },
+        {
+          "teamName": "Galatasaray",
+          "logoUrl": "",
+          "budget": 48000000,
+          "reputation": 90,
+          "starRating": 5,
+          "teamColor": "#A90432",
+          "formation": "4-2-3-1",
+          "players": []
+        },
+        {
+          "teamName": "Beşiktaş",
+          "logoUrl": "",
+          "budget": 38000000,
+          "reputation": 84,
+          "starRating": 4,
+          "teamColor": "#111111",
+          "formation": "4-2-3-1",
+          "players": []
+        },
+        {
+          "teamName": "Trabzonspor",
+          "logoUrl": "",
+          "budget": 30000000,
+          "reputation": 80,
+          "starRating": 4,
+          "teamColor": "#7B1F42",
+          "formation": "4-3-3",
+          "players": []
+        }
+      ]
+    }
+  ]
+}
